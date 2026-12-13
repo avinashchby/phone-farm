@@ -1,8 +1,7 @@
 # tests/test_state_persistence.py
 import pytest
-from pathlib import Path
 from phone_farm.db import Database
-from phone_farm.web.state import AppState, TestRun
+from phone_farm.web.state import AppState
 
 
 @pytest.fixture
